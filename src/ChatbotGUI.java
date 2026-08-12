@@ -13,19 +13,15 @@ public class ChatbotGUI extends JFrame {
     private JButton clearButton;
     private JLabel statusLabel;
 
-    // ---------------------------------------
+    
     // COLORS
-    // ---------------------------------------
-
     private final Color HEADER_COLOR = new Color(35, 40, 60);
     private final Color BACKGROUND_COLOR = new Color(245, 247, 250);
     private final Color INPUT_COLOR = Color.WHITE;
     private final Color USER_COLOR = new Color(40, 90, 180);
 
-    // ---------------------------------------
+    
     // CONSTRUCTOR
-    // ---------------------------------------
-
     public ChatbotGUI() {
 
         setTitle("AI Java Chatbot");
@@ -40,9 +36,8 @@ public class ChatbotGUI extends JFrame {
 
         setLayout(new BorderLayout());
 
-        // =======================================
+        
         // HEADER
-        // =======================================
 
         JPanel headerPanel = new JPanel(new BorderLayout());
 
@@ -104,9 +99,8 @@ public class ChatbotGUI extends JFrame {
                 headerPanel,
                 BorderLayout.NORTH);
 
-        // =======================================
+
         // CHAT AREA
-        // =======================================
 
         chatArea = new JTextArea();
 
@@ -138,9 +132,8 @@ public class ChatbotGUI extends JFrame {
                 scrollPane,
                 BorderLayout.CENTER);
 
-        // =======================================
+        
         // BOTTOM PANEL
-        // =======================================
 
         JPanel bottomPanel = new JPanel(
                 new BorderLayout(10, 10));
@@ -214,9 +207,9 @@ public class ChatbotGUI extends JFrame {
                 bottomPanel,
                 BorderLayout.SOUTH);
 
-        // =======================================
+        
         // EVENTS
-        // =======================================
+        
 
         sendButton.addActionListener(
                 this::sendMessage);
@@ -227,9 +220,8 @@ public class ChatbotGUI extends JFrame {
         clearButton.addActionListener(
                 e -> clearChat());
 
-        // =======================================
+        
         // WELCOME MESSAGE
-        // =======================================
 
         addBotMessage(
                 "Hello! 👋 Welcome to AI Java Chatbot.");
@@ -239,10 +231,8 @@ public class ChatbotGUI extends JFrame {
                         + "AI, NLP, DBMS, DSA and Operating Systems.");
     }
 
-    // =======================================
-    // SEND MESSAGE
-    // =======================================
 
+    // SEND MESSAGE
     private void sendMessage(ActionEvent event) {
 
         String input = inputField.getText().trim();
@@ -298,9 +288,8 @@ public class ChatbotGUI extends JFrame {
         }
     }
 
-    // =======================================
+    
     // USER MESSAGE
-    // =======================================
 
     private void addUserMessage(String message) {
 
@@ -315,9 +304,8 @@ public class ChatbotGUI extends JFrame {
         scrollToBottom();
     }
 
-    // =======================================
+    
     // BOT MESSAGE
-    // =======================================
 
     private void addBotMessage(String message) {
 
@@ -332,9 +320,8 @@ public class ChatbotGUI extends JFrame {
         scrollToBottom();
     }
 
-    // =======================================
+    
     // CURRENT TIME
-    // =======================================
 
     private String getCurrentTime() {
 
@@ -344,10 +331,8 @@ public class ChatbotGUI extends JFrame {
                 new Date());
     }
 
-    // =======================================
+    
     // CLEAR CHAT
-    // =======================================
-
     private void clearChat() {
 
         int choice = JOptionPane.showConfirmDialog(
@@ -365,9 +350,8 @@ public class ChatbotGUI extends JFrame {
         }
     }
 
-    // =======================================
+    
     // AUTO SCROLL
-    // =======================================
 
     private void scrollToBottom() {
 
@@ -375,9 +359,8 @@ public class ChatbotGUI extends JFrame {
                 chatArea.getDocument().getLength());
     }
 
-    // =======================================
+    
     // MAIN METHOD
-    // =======================================
 
     public static void main(String[] args) {
 
