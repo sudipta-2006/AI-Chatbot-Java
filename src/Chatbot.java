@@ -2,22 +2,15 @@ import java.util.Scanner;
 
 public class Chatbot {
 
-    // ---------------------------------------
     // GET CHATBOT RESPONSE
-    // ---------------------------------------
-
     public static String getResponse(String input) {
 
-        // Detect user's intent
         String intent = NLPProcessor.detectIntent(input);
 
-        // Generate response
         return ResponseGenerator.generateResponse(intent);
     }
 
-    // ---------------------------------------
     // MAIN METHOD
-    // ---------------------------------------
 
     public static void main(String[] args) {
 
