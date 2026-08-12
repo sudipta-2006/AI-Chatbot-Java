@@ -1,9 +1,6 @@
 public class NLPProcessor {
 
-    // ---------------------------------------
     // TEXT PREPROCESSING
-    // ---------------------------------------
-
     public static String preprocess(String input) {
 
         input = input.toLowerCase();
@@ -19,9 +16,7 @@ public class NLPProcessor {
         return input;
     }
 
-    // ---------------------------------------
     // INTENT DETECTION
-    // ---------------------------------------
 
     public static String detectIntent(String input) {
 
@@ -32,9 +27,7 @@ public class NLPProcessor {
             return "unknown";
         }
 
-        // ---------------------------------------
         // GREETING
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -48,9 +41,7 @@ public class NLPProcessor {
             return "greeting";
         }
 
-        // ---------------------------------------
         // HOW ARE YOU
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -61,9 +52,7 @@ public class NLPProcessor {
             return "how_are_you";
         }
 
-        // ---------------------------------------
         // HELP
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -75,9 +64,8 @@ public class NLPProcessor {
             return "help";
         }
 
-        // ---------------------------------------
         // ABOUT CHATBOT
-        // ---------------------------------------
+        
 
         if (containsAny(
                 input,
@@ -89,9 +77,7 @@ public class NLPProcessor {
             return "about";
         }
 
-        // ---------------------------------------
         // JAVA
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -103,9 +89,7 @@ public class NLPProcessor {
             return "java";
         }
 
-        // ---------------------------------------
         // OOP
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -117,9 +101,7 @@ public class NLPProcessor {
             return "oop";
         }
 
-        // ---------------------------------------
         // PYTHON
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -128,9 +110,7 @@ public class NLPProcessor {
             return "python";
         }
 
-        // ---------------------------------------
         // ARTIFICIAL INTELLIGENCE
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -142,9 +122,7 @@ public class NLPProcessor {
             return "ai";
         }
 
-        // ---------------------------------------
         // MACHINE LEARNING
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -154,9 +132,7 @@ public class NLPProcessor {
             return "machine_learning";
         }
 
-        // ---------------------------------------
         // NATURAL LANGUAGE PROCESSING
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -167,9 +143,7 @@ public class NLPProcessor {
             return "nlp";
         }
 
-        // ---------------------------------------
         // DATABASE / DBMS
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -181,9 +155,7 @@ public class NLPProcessor {
             return "dbms";
         }
 
-        // ---------------------------------------
         // DSA
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -196,9 +168,7 @@ public class NLPProcessor {
             return "dsa";
         }
 
-        // ---------------------------------------
         // OPERATING SYSTEM
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -208,9 +178,7 @@ public class NLPProcessor {
             return "os";
         }
 
-        // ---------------------------------------
         // WEB DEVELOPMENT
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -223,9 +191,7 @@ public class NLPProcessor {
             return "web_development";
         }
 
-        // ---------------------------------------
         // THANKS
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -237,9 +203,7 @@ public class NLPProcessor {
             return "thanks";
         }
 
-        // ---------------------------------------
         // GOODBYE
-        // ---------------------------------------
 
         if (containsAny(
                 input,
@@ -252,16 +216,13 @@ public class NLPProcessor {
             return "goodbye";
         }
 
-        // ---------------------------------------
+        
         // UNKNOWN
-        // ---------------------------------------
 
         return "unknown";
     }
 
-    // ---------------------------------------
     // KEYWORD MATCHING
-    // ---------------------------------------
 
     private static boolean containsAny(
             String input,
