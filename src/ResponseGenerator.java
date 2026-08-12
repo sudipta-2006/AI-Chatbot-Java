@@ -1,8 +1,7 @@
 public class ResponseGenerator {
 
-    // ---------------------------------------
+    
     // GENERATE RESPONSE
-    // ---------------------------------------
 
     public static String generateResponse(String intent) {
 
